@@ -1,4 +1,3 @@
-"# Espacio de trabajo de Brenda" 
 # SGP-NovaTech
 
 Sistema web de gestion de proyectos para NovaTech Consulting.
